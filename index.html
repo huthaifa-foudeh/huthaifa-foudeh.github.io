@@ -219,7 +219,7 @@
         <div class="wide"><dt>Email</dt><dd><a href="mailto:huthaifa.foudeh@gmail.com">huthaifa.foudeh@gmail.com</a></dd></div>
         <div class="l"><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/huthaifa-foudeh/">in/huthaifa-foudeh</a></dd></div>
         <div><dt>GitHub</dt><dd><a href="https://github.com/huthaifa-foudeh">huthaifa-foudeh</a></dd></div>
-        <div class="wide"><dt>Revision</dt><dd>November 2026</dd></div>
+        <div class="wide"><dt>Revision</dt><dd>December 2026</dd></div>
       </dl>
     </header>
 
@@ -230,7 +230,7 @@
           <div class="entry-text">
             <h3>Madarat United for Logistics Services, Jeddah</h3>
             <p class="meta">Operations developer (contract), May to June 2026. Google Apps Script, Google Sheets.</p>
-            <p>Built, with AI-assisted development, the order and transport management system the operations team runs on Google Sheets.</p>
+            <p>Built the order and transport management system the operations team runs on Google Sheets.</p>
             <ul>
               <li>A shared Apps Script library holds the core logic: automatic order numbering, dynamic and retroactive pricing, one row per truck when an order is split, and status rules that lock finished rows.</li>
               <li>LockService and a time-driven cleanup trigger let many employees work in the same sheet safely.</li>
@@ -283,6 +283,15 @@
           </div>
         </article>
 
+        <article class="entry text-only">
+          <div class="entry-text">
+            <h3>Headless Armbian box over one USB cable</h3>
+            <p class="meta">2026. Armbian, Linux USB gadget (configfs), device-tree overlays, Bash.</p>
+            <p>Turns the USB-OTG port of a cheap Armbian TV box into a USB network adapter and a serial console, so one cable to a laptop gives SSH and a rescue shell with no screen, keyboard or Ethernet. Tested on an Amlogic S905W box and a Rockchip RK3318 box; the Rockchip board needed a device-tree overlay to put its OTG controller in device mode. Several boxes can share one laptop, each on its own subnet.</p>
+            <p class="more"><a href="https://github.com/huthaifa-foudeh/armbian-usb-otg-gadget">Scripts and guide on GitHub</a></p>
+          </div>
+        </article>
+
         <article class="entry">
           <figure>
             <img src="images/cressida-prints.jpg" width="960" height="720" loading="lazy" alt="Printed grey PETG bearings next to the broken original part and the aiming screw with its ball">
@@ -291,7 +300,7 @@
             <h3>Toyota Cressida headlamp bearing</h3>
             <p class="meta">2026, design job for a customer. OpenSCAD, PETG.</p>
             <p>A replacement for the plastic ball socket of the headlamp aiming screw on the 1985&ndash;88 Cressida, rebuilt from caliper measurements of a broken original. The ball snaps in from the fork tip and lips keep it from coming out. Standard M6 hardware fits after printing, and nothing needs supports. Printed, tested and delivered.</p>
-            <p class="more"><a href="https://github.com/huthaifa-foudeh/toyota-cressida-headlamp-bearing/tree/main/headlamp-bearing">Source and STL on GitHub</a></p>
+            <p class="more"><a href="https://github.com/huthaifa-foudeh/toyota-cressida-parts/tree/main/headlamp-bearing">Source and STL on GitHub</a></p>
           </div>
         </article>
 
@@ -303,7 +312,7 @@
             <h3>Toyota Cressida headrest plate</h3>
             <p class="meta">2026, design job for the same customer. OpenSCAD, PETG.</p>
             <p>A replacement for the plastic plate that holds the front seat headrest, rebuilt from photos and caliper measurements of a cracked original. It comes as an exact copy, a reinforced version, and a thin frame that is printed first to check the fit. The first frame confirmed every hole and slot, and the outline was then corrected by under a millimetre at the ends and corners.</p>
-            <p class="more"><a href="https://github.com/huthaifa-foudeh/toyota-cressida-headlamp-bearing/tree/main/headrest-plate">Source and STL on GitHub</a></p>
+            <p class="more"><a href="https://github.com/huthaifa-foudeh/toyota-cressida-parts/tree/main/headrest-plate">Source and STL on GitHub</a></p>
           </div>
         </article>
 
@@ -359,8 +368,6 @@
       <section id="skills" aria-labelledby="skills-h">
         <h2 id="skills-h">Skills</h2>
         <dl class="skills">
-          <dt>AI tools</dt>
-          <dd>Agentic AI and AI-assisted development (Claude Code): directing agents to write, debug and document software, then testing the result</dd>
           <dt>Robotics and simulation</dt>
           <dd>ROS 2 Jazzy, Gazebo Harmonic</dd>
           <dt>Programming</dt>
@@ -370,7 +377,7 @@
           <dt>Mechanical design</dt>
           <dd>SolidWorks, AutoCAD, OpenSCAD, reverse engineering from measurements, CNC-machined parts, drivetrain and machine design, HVAC layouts, FDM printing in PLA and PETG</dd>
           <dt>Environment</dt>
-          <dd>Ubuntu 24.04, Bash, VS Code, PlatformIO</dd>
+          <dd>Ubuntu 24.04, Armbian and embedded Linux, Bash, systemd, VS Code, PlatformIO</dd>
           <dt>Languages</dt>
           <dd>Arabic (native), English (professional working proficiency)</dd>
         </dl>
