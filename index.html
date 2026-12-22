@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Huthaifa Foudeh | Mechanical engineer, mobile robots</title>
-<meta name="description" content="Huthaifa Foudeh designs and builds mobile robots: chassis, drivetrain and wiring. Final-year mechanical engineering student at JUST, based in Jeddah, Saudi Arabia.">
-<meta property="og:title" content="Huthaifa Foudeh | Mechanical engineer, mobile robots">
-<meta property="og:description" content="Mobile robots, from CAD to wiring. Projects, build logs and contact.">
+<title>Huthaifa Foudeh | Mechanical engineer, robots and drones</title>
+<meta name="description" content="Huthaifa Foudeh designs and builds robots and drones: chassis, drivetrain, wiring and code. Final-year mechanical engineering student at JUST, based in Riyadh, Saudi Arabia.">
+<meta property="og:title" content="Huthaifa Foudeh | Mechanical engineer, robots and drones">
+<meta property="og:description" content="Robots and drones, from CAD to wiring and code. Projects, build logs and contact.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://huthaifa-foudeh.github.io/">
 <meta property="og:image" content="https://huthaifa-foudeh.github.io/images/apl-paired-motors.jpg">
@@ -206,12 +206,12 @@
     <header class="hero">
       <div class="hero-text">
         <h1>Huthaifa Foudeh</h1>
-        <p class="lede">I design and build mobile robots: the chassis, the drivetrain and the wiring.</p>
-        <p>Final-year mechanical engineering student at Jordan University of Science and Technology, specialising in mechatronics and control. Looking for hands-on work in robotics, autonomous systems or R&amp;D.</p>
+        <p class="lede">I design and build robots and drones: the chassis, the drivetrain, the wiring and the code.</p>
+        <p>Final-year mechanical engineering student at Jordan University of Science and Technology, specialising in mechatronics and control. Looking for hands-on work in robotics, unmanned and autonomous systems, or R&amp;D.</p>
       </div>
 
       <dl class="title-block" aria-label="Details">
-        <div class="l"><dt>Based in</dt><dd>Jeddah, Saudi Arabia</dd></div>
+        <div class="l"><dt>Based in</dt><dd>Riyadh, Saudi Arabia</dd></div>
         <div><dt>Open to</dt><dd>Roles anywhere in Saudi Arabia</dd></div>
         <div class="l"><dt>Graduating</dt><dd>February 2027</dd></div>
         <div><dt>Degree</dt><dd>B.Sc. Mechanical Engineering</dd></div>
@@ -226,6 +226,19 @@
     <main>
       <section id="work" aria-labelledby="work-h">
         <h2 id="work-h">Work</h2>
+        <article class="entry text-only">
+          <div class="entry-text">
+            <h3>AlfaisalX Center, Alfaisal University, Riyadh</h3>
+            <p class="meta">Drone systems trainee, November 2026 to present, under Prof. Anis Koubaa.</p>
+            <ul>
+              <li>Built an FPV drone by hand, screw by screw, and soldered every part, flight controller included.</li>
+              <li>Assembled the center's Holybro X650, and designed and 3D-printed custom parts.</li>
+              <li>Set up Jetson companion computers on PX4 and ArduPilot drones, linked to the Pixhawk over MAVLink, and benchmarked language models running on the Jetson with llama.cpp.</li>
+              <li>Built Flight Deck, a one-screen launcher for the center's PX4 flight simulators and QGroundControl.</li>
+            </ul>
+          </div>
+        </article>
+
         <article class="entry text-only">
           <div class="entry-text">
             <h3>Madarat United for Logistics Services, Jeddah</h3>
@@ -258,13 +271,13 @@
           <div class="entry-text">
             <h3>Autonomous Platforms Lab (APL), JUST</h3>
             <p class="meta">Robotics developer and mechanical designer, July 2023 to August 2024. Supervisor: Dr. Yahia M. Al-Smadi.</p>
-            <p>Sole engineer on a four-corner tracked ground platform designed for a 350&nbsp;kg payload, inside a ten-member lab.</p>
+            <p>Dr. Al-Smadi conceived a four-corner tracked ground platform designed for a 350&nbsp;kg payload. I was the sole engineer who designed and built it, inside a ten-member lab.</p>
             <ul>
-              <li>Drivetrain from BLDC hub motors salvaged from hoverboards, paired back to back at each corner to double the drive torque.</li>
+              <li>Drivetrain on Dr. Al-Smadi's low-cost design: BLDC hub motors salvaged from hoverboards, paired back to back at each corner to double the drive torque.</li>
               <li>Custom sprockets designed and CNC-machined to carry rubber tracks between the paired wheels.</li>
               <li>Chassis modelled in SolidWorks, 17 parts, around standard steel tube so it only needs cutting and welding.</li>
               <li>Wiring harness built by hand. Joystick differential mixing on an Arduino, proven on a four-LED test rig before the drivetrain was powered.</li>
-              <li>Exhibited at AIDTSEC 2023. The project stopped when external funding ended, with drivetrain, wiring and control complete.</li>
+              <li>Represented APL as an exhibitor at AIDTSEC 2023. The project stopped when external funding ended, with drivetrain, wiring and control complete.</li>
             </ul>
             <p class="more"><a href="https://github.com/huthaifa-foudeh/apl-tracked-platform">Build log and CAD on GitHub</a></p>
           </div>
@@ -273,6 +286,15 @@
 
       <section id="projects" aria-labelledby="projects-h">
         <h2 id="projects-h">Projects</h2>
+
+        <article class="entry text-only">
+          <div class="entry-text">
+            <h3>X650 drone 3D assembly guide</h3>
+            <p class="meta">2026. three.js, HTML. Arabic and English.</p>
+            <p>An interactive 3D animation that walks through assembling the Holybro X650 development kit with a Pixhawk 6X flight controller in 13 steps, from the kit on the bench to a hover test. Each step shows the parts and screw sizes, and the wiring follows PX4's guide, with the PX4 Quad X motor order.</p>
+            <p class="more"><a href="https://huthaifa-foudeh.github.io/x650-3d-assembly/">Open the guide</a></p>
+          </div>
+        </article>
 
         <article class="entry text-only">
           <div class="entry-text">
@@ -368,14 +390,16 @@
       <section id="skills" aria-labelledby="skills-h">
         <h2 id="skills-h">Skills</h2>
         <dl class="skills">
+          <dt>Drones and autopilots</dt>
+          <dd>PX4, ArduPilot, MAVLink, QGroundControl, NVIDIA Jetson companion computers, FPV builds</dd>
           <dt>Robotics and simulation</dt>
-          <dd>ROS 2 Jazzy, Gazebo Harmonic</dd>
+          <dd>Gazebo Harmonic, ROS 2 Jazzy (still learning)</dd>
           <dt>Programming</dt>
           <dd>Python (pandas, openpyxl), C++, JavaScript and Google Apps Script, Git</dd>
           <dt>Embedded and electronics</dt>
           <dd>ESP32, Arduino, Raspberry Pi, BLDC and DC motor control, wiring harnesses and soldering, digital logic</dd>
           <dt>Mechanical design</dt>
-          <dd>SolidWorks, AutoCAD, OpenSCAD, reverse engineering from measurements, CNC-machined parts, drivetrain and machine design, HVAC layouts, FDM printing in PLA and PETG</dd>
+          <dd>SolidWorks, AutoCAD, OpenSCAD, CadQuery, reverse engineering from measurements, CNC-machined parts, drivetrain and machine design, HVAC layouts, FDM printing in PLA and PETG</dd>
           <dt>Environment</dt>
           <dd>Ubuntu 24.04, Armbian and embedded Linux, Bash, systemd, VS Code, PlatformIO</dd>
           <dt>Languages</dt>
